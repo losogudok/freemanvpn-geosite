@@ -51,8 +51,12 @@ DOMAIN-SUFFIX,stitch.googleapis.com
 DOMAIN-SUFFIX,playground.google
 DOMAIN-SUFFIX,antigravity-pa.googleapis.com
 DOMAIN-SUFFIX,antigravity.googleapis.com
+DOMAIN,aicode.googleapis.com
 DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,antigravity.google.com
 DOMAIN-SUFFIX,antigravity-unleash.goog
+DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
+DOMAIN,antigravity-ide-auto-updater-974169037036.us-central1.run.app
 DOMAIN-SUFFIX,clients6.google.com
 DOMAIN-SUFFIX,aitestkitchen.withgoogle.com
 DOMAIN-SUFFIX,apis.google.com
