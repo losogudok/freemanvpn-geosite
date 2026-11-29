@@ -77,8 +77,12 @@ domain:playground.google
 # Google DeepMind - Antigravity
 domain:antigravity-pa.googleapis.com
 domain:antigravity.googleapis.com
+full:aicode.googleapis.com
 domain:antigravity.google
+domain:antigravity.google.com
 domain:antigravity-unleash.goog
+full:antigravity-cli-auto-updater-974169037036.us-central1.run.app
+full:antigravity-ide-auto-updater-974169037036.us-central1.run.app
 
 # Google DeepMind - Other
 domain:clients6.google.com
