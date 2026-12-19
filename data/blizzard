@@ -1,16 +1,21 @@
 # Battle.net and Blizzard game services
 domain:battle.net
 domain:blizzard.com
+domain:blizzardgearstore.com
 domain:blz-contentstack.com
 
 # Battle.net client and game content delivery
 full:blizzard.gcdn.cloudn.co.kr
+full:blizzard.nefficient.co.kr
+full:blizzcon-a.akamaihd.net
 full:blzddist1-a.akamaihd.net
 full:blzddist2-a.akamaihd.net
 full:blzddist3-a.akamaihd.net
 full:blzddistkr1-a.akamaihd.net
+full:blzmedia-a.akamaihd.net
 full:bnetcmsus-a.akamaihd.net
 full:bnetproduct-a.akamaihd.net
+full:bnetshopus.akamaized.net
 full:blznav.akamaized.net
 full:blzprofile.akamaized.net
 
@@ -22,6 +27,7 @@ domain:diablo4.com
 domain:diabloimmortal.com
 
 # Hearthstone
+domain:firesidegatherings.com
 domain:playhearthstone.com
 
 # Heroes of the Storm
