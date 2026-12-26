@@ -102,6 +102,7 @@ rules:
 <tr><td><code>pinterest</code></td><td>Pinterest</td><td>Убираем рекламу на сервисе, direct</td></tr>
 <tr><td><code>spotify</code></td><td>Spotify</td><td>Все домены Spotify, direct</td></tr>
 <tr><td><code>spotify-auth</code></td><td>Сайт и авторизация Spotify</td><td>Proxy, правило выше spotify</td></tr>
+<tr><td><code>proxy</code></td><td>Кастомные домены через VPN</td><td>Proxy, правило выше direct и geoip:direct</td></tr>
 </tbody>
 </table>
 
