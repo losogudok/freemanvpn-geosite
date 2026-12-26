@@ -142,7 +142,13 @@ class RulesetTests(unittest.TestCase):
                                 # Drain the tunnel until rejection completes and is logged.
                                 while connection.recv(4096):
                                     pass
-                            lines = [line for line in log.read_text().splitlines() if f"--> {domain}:443 " in line]
+                            deadline = time.monotonic() + 2
+                            lines = []
+                            while time.monotonic() < deadline:
+                                lines = [line for line in log.read_text().splitlines() if f"--> {domain}:443 " in line]
+                                if lines:
+                                    break
+                                time.sleep(0.02)
                             self.assertTrue(lines, log.read_text())
                             self.assertEqual("match RuleSet(fixture)" in lines[-1], expected)
 

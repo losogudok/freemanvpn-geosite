@@ -46,19 +46,6 @@ jobs:
           DAILY_TAG=$(date +%Y%m%d%H%M)
           echo "DAILY_TAG=$DAILY_TAG" >> $GITHUB_ENV
 
-      - name: Create Tag
-        if: github.ref_name == 'master'
-        uses: actions/github-script@v9
-        with:
-          script: |
-            const { DAILY_TAG } = process.env
-            await github.rest.git.createRef({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              ref: `refs/tags/${DAILY_TAG}`,
-              sha: context.sha
-            })
-
       - name: Build geosite.dat
         run: |
           set -euo pipefail
@@ -138,6 +125,8 @@ jobs:
           git add release/
           git commit -m "Release ${{ env.DAILY_TAG }}" || echo "No changes to commit"
           git push origin master
+          git tag "${{ env.DAILY_TAG }}"
+          git push origin "refs/tags/${{ env.DAILY_TAG }}"
 
       - name: MASTER Publish GitHub Release
         if: github.ref_name == 'master'
